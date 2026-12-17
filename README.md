@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Lordson Mboko Mavungu
 
-<!--
-**Lord23424/Lord23424** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT Support & Helpdesk technician and Cybersecurity student at Southern Maine Community College (SMCC) in Portland, Maine. I speak English and French fluently and focus on practical troubleshooting, network defense, and clear technical documentation.
 
-Here are some ideas to get you started:
+## Completed Courses (Google Cybersecurity Certificate)
+- Foundations of Cybersecurity
+- Play It Safe: Manage Security Risks
+- Connect and Protect: Networks and Network Security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Building & Studying
+- Remaining Google Cybersecurity Certificate coursework (Linux, SQL, detection, and Python)
+- Core IT foundations: hardware diagnostics, system setup, Active Directory, SQL, and network protocols
+
+## What You'll Find Here
+- Concise study notes and command-line checklists
+- Small practice scripts and home-lab walkthroughs
